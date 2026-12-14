@@ -1,0 +1,4 @@
+[project]
+name = "miqeh"
+version = "0.1.0"
+description = "miqeh: compact git utility for branch age (python)"

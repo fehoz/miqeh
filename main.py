@@ -1,0 +1,9 @@
+"""miqeh: compact git utility for branch age (python)"""
+import sys
+
+def run(args: list[str]) -> int:
+    print("miqeh: branch-age ok", len(args))
+    return 0
+
+if __name__ == "__main__":
+    raise SystemExit(run(sys.argv[1:]))
